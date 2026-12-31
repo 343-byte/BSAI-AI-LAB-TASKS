@@ -1,0 +1,451 @@
+student_id,gender,department,study_hours,attendance_percent,previous_marks,sleep_hours,final_marks
+1001,Female,Computer Science,8.0,92.3,52.0,6.6,74.1
+1002,Female,Artificial Intelligence,5.7,67.0,83.8,6.7,89.3
+1003,Male,Computer Science,3.5,90.2,63.9,6.4,73.6
+1004,Female,Computer Science,8.0,59.5,58.8,4.6,68.7
+1005,Male,Artificial Intelligence,7.9,57.1,75.4,8.8,89.2
+1006,Female,Mathematics,5.4,68.8,66.6,9.3,66.3
+1007,Female,Artificial Intelligence,4.6,81.6,92.9,7.6,80.4
+1008,Male,Artificial Intelligence,5.2,81.9,50.9,8.5,66.3
+1009,Female,Computer Science,6.1,66.2,55.1,7.1,59.2
+1010,Male,Business Administration,5.2,79.9,86.1,6.1,78.4
+1011,Male,Business Administration,4.3,100,56.1,8.7,75.9
+1012,Male,Business Administration,1.7,78.6,69.3,6.8,65.9
+1013,Female,Computer Science,5.8,78.4,29.0,7.8,63.5
+1014,Male,Mathematics,6.4,72.3,80.3,6.9,81.9
+1015,Male,Computer Science,6.2,98.9,54.3,9.1,81.3
+1016,Female,Computer Science,3.8,90.6,87.7,,90.1
+1017,Male,Artificial Intelligence,4.3,91.1,55.5,6.8,71.1
+1018,Female,Artificial Intelligence,6.3,72.6,76.8,5.5,84.6
+1019,Male,Business Administration,7.9,68.5,51.5,7.9,86.9
+1020,Female,Computer Science,3.8,80.4,51.1,4.9,68.8
+1021,Male,Artificial Intelligence,2.9,85.0,79.2,6.7,69.3
+1022,Female,Computer Science,8.0,75.3,55.3,8.4,77.5
+1023,Female,Artificial Intelligence,3.5,69.1,41.1,5.6,55.1
+1024,Female,Artificial Intelligence,1.4,70.7,61.0,5.4,74.7
+1025,Female,Computer Science,4.8,73.8,90.3,6.0,81.3
+1026,Male,Business Administration,8.7,87.3,73.6,6.0,94.6
+1027,Male,Mathematics,7.1,63.2,51.3,7.6,78.6
+1028,Male,Mathematics,7.8,72.8,50.7,6.4,65.4
+1029,Female,Artificial Intelligence,2.9,67.8,83.7,,79.1
+1030,Female,Mathematics,5.3,72.5,62.8,7.6,72.3
+1031,Male,Artificial Intelligence,0.7,67.2,57.8,6.4,56.6
+1032,Male,Business Administration,8.1,91.6,66.3,4.6,84.2
+1033,Female,Computer Science,7.6,60.2,57.4,9.3,73.7
+1034,Female,Business Administration,5.8,77.1,64.2,5.6,79.1
+1035,Male,Mathematics,8.6,80.7,90.2,6.2,99.1
+1036,Male,Business Administration,2.1,89.7,58.4,9.0,66.7
+1037,Female,Business Administration,5.9,,70.8,8.2,91.6
+1038,Male,Business Administration,5.4,94.3,77.2,9.3,86.8
+1039,Female,Artificial Intelligence,1.7,65.4,75.3,6.1,64.5
+1040,Female,Computer Science,8.8,58.9,72.7,4.5,93.1
+1041,Female,Business Administration,6.6,89.1,66.2,5.2,86.3
+1042,Female,Business Administration,3.6,79.2,65.7,7.6,76.1
+1043,Female,Mathematics,3.7,64.1,50.4,6.2,64.5
+1044,Male,Artificial Intelligence,1.2,74.4,65.1,7.0,60.5
+1045,Male,Computer Science,3.2,93.3,51.8,7.0,68.1
+1046,Male,Business Administration,4.0,85.9,68.5,5.3,69.6
+1047,Female,Computer Science,3.2,85.6,51.2,5.2,62.8
+1048,Male,Computer Science,5.9,71.2,49.7,6.1,75.1
+1049,Female,Artificial Intelligence,4.1,75.3,60.0,6.5,72.4
+1050,Male,Artificial Intelligence,7.7,87.1,61.9,8.3,87.3
+1051,Female,Computer Science,7.2,59.9,62.2,6.3,72.9
+1052,Male,Mathematics,2.3,75.1,53.8,4.9,52.4
+1053,Female,Computer Science,2.8,70.7,68.3,8.2,87.1
+1054,Male,Computer Science,2.7,,83.9,4.7,65.7
+1055,Male,Computer Science,2.2,74.3,90.6,6.5,75.9
+1056,Male,Business Administration,8.8,82.3,43.6,9.4,75.4
+1057,Female,Artificial Intelligence,8.9,83.3,57.4,5.8,97.8
+1058,Female,Artificial Intelligence,0.7,69.5,64.8,8.8,67.7
+1059,Male,Business Administration,1.7,66.9,39.1,6.3,47.8
+1060,Female,Business Administration,6.7,65.0,81.5,7.8,93.0
+1061,Female,Business Administration,1.7,97.4,59.1,5.1,71.8
+1062,Female,Artificial Intelligence,3.1,95.4,34.8,5.0,60.7
+1063,Female,Computer Science,4.5,,68.7,8.7,77.0
+1064,Female,Mathematics,4.1,55.3,39.8,5.4,60.7
+1065,Male,Computer Science,6.6,66.0,67.4,5.5,74.1
+1066,Female,Mathematics,6.8,97.9,68.2,8.1,91.2
+1067,Female,Artificial Intelligence,8.1,91.4,60.8,7.2,96.2
+1068,Male,Artificial Intelligence,4.9,99.8,84.3,6.9,81.7
+1069,Male,Mathematics,3.7,75.3,60.7,8.0,61.0
+1070,Female,Artificial Intelligence,7.4,69.9,62.3,4.7,81.0
+1071,Male,Business Administration,5.7,70.8,62.0,,80.4
+1072,Female,Computer Science,6.9,80.2,41.5,8.8,74.1
+1073,Male,Computer Science,6.4,65.4,73.9,8.7,75.8
+1074,Male,Artificial Intelligence,4.6,85.4,97.6,6.4,90.3
+1075,Male,Computer Science,2.8,58.7,73.5,4.6,59.2
+1076,Female,Computer Science,5.2,68.6,39.5,8.5,68.5
+1077,Female,Computer Science,2.7,82.9,47.8,9.1,68.4
+1078,Female,Business Administration,8.1,82.0,60.4,9.3,86.8
+1079,Female,Artificial Intelligence,8.6,100,42.9,7.8,87.9
+1080,Female,Computer Science,4.5,77.3,62.3,8.1,86.7
+1081,Female,Computer Science,5.1,79.8,77.9,4.9,86.3
+1082,Female,Computer Science,5.3,80.6,51.3,5.9,71.6
+1083,Female,Computer Science,8.8,63.7,57.1,5.7,85.3
+1084,Female,Artificial Intelligence,0.5,54.1,37.6,7.0,55.3
+1085,Female,Artificial Intelligence,6.0,79.0,77.6,5.7,80.4
+1086,Female,Artificial Intelligence,3.4,96.4,62.1,7.4,65.9
+1087,Male,Artificial Intelligence,1.5,90.5,77.8,6.1,68.8
+1088,Female,Artificial Intelligence,4.3,83.4,71.3,6.1,80.1
+1089,Male,Artificial Intelligence,6.7,82.8,54.7,8.2,75.7
+1090,Female,Computer Science,8.9,83.8,53.3,9.5,100
+1091,Female,Business Administration,3.8,63.0,52.0,6.5,59.0
+1092,Male,Computer Science,2.6,70.6,60.1,7.6,64.9
+1093,Male,Artificial Intelligence,8.9,65.1,48.0,7.6,78.2
+1094,Male,Computer Science,7.3,54.8,73.4,6.3,72.4
+1095,Male,Computer Science,3.8,87.6,55.7,9.2,73.5
+1096,Female,Computer Science,2.0,95.2,52.3,8.6,63.2
+1097,Female,Computer Science,1.5,66.5,73.3,6.2,51.9
+1098,Female,Computer Science,7.0,75.3,55.6,6.6,72.3
+1099,Male,Business Administration,3.4,80.3,69.4,5.7,58.5
+1100,Female,Mathematics,1.3,89.1,58.2,9.5,61.0
+1101,Female,Business Administration,4.0,73.6,66.3,8.1,66.8
+1102,Male,Artificial Intelligence,2.7,75.9,71.8,8.0,61.6
+1103,Male,Artificial Intelligence,3.2,94.4,42.1,6.1,65.1
+1104,Male,Artificial Intelligence,3.0,60.3,62.0,5.5,50.4
+1105,Male,Artificial Intelligence,8.6,68.1,90.3,5.7,100
+1106,Male,Artificial Intelligence,4.0,69.3,50.1,6.4,67.4
+1107,Male,Artificial Intelligence,5.5,66.9,58.4,8.3,69.0
+1108,Female,Artificial Intelligence,7.8,85.9,53.6,8.5,99.9
+1109,Male,Computer Science,0.5,79.0,69.5,5.4,58.9
+1110,Female,Artificial Intelligence,3.0,48.6,75.3,5.1,67.8
+1111,Male,Computer Science,0.8,55.0,73.6,8.2,61.0
+1112,Female,Business Administration,8.4,52.1,57.1,7.7,79.1
+1113,Male,Computer Science,8.7,65.4,72.3,7.7,87.9
+1114,Male,Computer Science,5.0,78.4,71.2,8.3,83.9
+1115,Female,Artificial Intelligence,3.6,100,58.3,4.6,71.0
+1116,Female,Computer Science,7.5,75.3,73.0,7.3,88.6
+1117,Male,Computer Science,6.3,64.6,75.9,6.9,84.3
+1118,Male,Artificial Intelligence,7.3,98.5,65.3,7.3,87.8
+1119,Female,Artificial Intelligence,8.3,86.3,76.6,8.9,100
+1120,Female,Business Administration,4.6,71.5,62.4,9.2,76.9
+1121,Female,Business Administration,7.9,60.7,36.9,4.6,72.0
+1122,Male,Mathematics,6.3,77.1,45.3,4.7,68.6
+1123,Male,Business Administration,1.0,62.6,40.8,5.5,55.7
+1124,Female,Business Administration,4.2,71.7,68.2,7.5,72.6
+1125,Male,Computer Science,8.6,77.1,74.4,5.6,94.5
+1126,Male,Business Administration,3.5,100,44.2,7.7,76.8
+1127,Male,Computer Science,2.9,85.2,47.9,5.5,54.4
+1128,Male,Artificial Intelligence,2.7,93.3,54.9,8.2,78.8
+1129,Female,Computer Science,6.8,83.6,78.3,5.6,89.5
+1130,Male,Mathematics,6.4,48.3,56.3,8.9,67.0
+1131,Male,Artificial Intelligence,6.8,72.3,67.4,7.9,83.4
+1132,Male,Artificial Intelligence,8.6,81.0,62.0,4.6,94.4
+1133,Male,Business Administration,4.4,57.4,61.5,8.2,68.4
+1134,Male,Mathematics,3.9,71.2,62.4,7.3,69.7
+1135,Male,Computer Science,5.9,93.0,65.9,8.3,82.2
+1136,Female,Computer Science,8.7,74.6,78.9,5.5,92.7
+1137,Female,Business Administration,8.1,90.8,61.0,4.9,91.2
+1138,Female,Computer Science,,,75.4,7.6,95.9
+1139,Male,Computer Science,8.7,88.8,52.5,6.2,79.1
+1140,Male,Computer Science,0.9,97.2,57.1,,56.5
+1141,Male,Computer Science,5.6,87.5,83.5,5.3,80.5
+1142,Female,Computer Science,8.9,69.3,61.4,6.6,82.0
+1143,Female,Artificial Intelligence,8.3,100,61.0,7.8,86.6
+1144,Female,Artificial Intelligence,7.4,80.2,77.5,8.4,94.3
+1145,Female,Artificial Intelligence,2.7,76.9,56.5,5.1,73.7
+1146,Male,Computer Science,3.9,61.0,78.9,7.4,82.4
+1147,Female,Computer Science,6.5,71.2,82.4,4.6,82.1
+1148,Male,Computer Science,0.9,90.7,98,5.1,85.8
+1149,Female,Computer Science,3.2,62.3,68.0,8.6,69.4
+1150,Male,Artificial Intelligence,6.7,99.5,70.9,7.1,98.0
+1151,Female,Business Administration,1.3,86.1,52.8,5.0,66.4
+1152,Female,Computer Science,5.1,86.9,85.4,6.5,86.1
+1153,Male,Artificial Intelligence,7.9,80.2,61.2,5.5,88.7
+1154,Male,Artificial Intelligence,8.7,73.7,59.0,8.3,72.3
+1155,Male,Mathematics,2.4,74.5,60.0,6.2,58.9
+1156,Male,Business Administration,2.7,,68.3,5.5,73.9
+1157,Female,Computer Science,3.5,84.8,75.2,8.1,84.4
+1158,Female,Business Administration,3.0,86.1,38.6,5.2,55.6
+1159,Female,Computer Science,3.7,82.3,69.1,8.1,81.3
+1160,Female,Business Administration,4.7,100,84.0,,82.1
+1161,Female,Computer Science,2.9,62.9,77.9,5.9,71.1
+1162,Female,Artificial Intelligence,5.7,83.8,79.8,7.0,80.6
+1163,Male,Computer Science,1.2,68.2,54.9,4.8,54.8
+1164,Female,Artificial Intelligence,3.4,80.1,63.1,5.5,73.9
+1165,Male,Computer Science,4.4,99.8,65.5,7.5,80.0
+1166,Male,Mathematics,2.0,88.5,57.2,8.6,74.7
+1167,Female,Business Administration,4.6,64.7,76.1,6.4,83.3
+1168,Female,Computer Science,5.4,88.1,68.2,7.4,85.1
+1169,Male,Computer Science,,100,65.0,7.1,71.9
+1170,Female,Computer Science,7.7,65.0,70.0,9.1,85.0
+1171,Male,Artificial Intelligence,2.1,70.8,64.1,8.0,64.2
+1172,Male,Artificial Intelligence,2.8,54.4,76.7,5.6,63.5
+1173,Male,Mathematics,5.6,82.9,67.1,6.4,91.1
+1174,Male,Business Administration,4.2,70.8,46.4,4.8,53.5
+1175,Female,Computer Science,1.6,66.1,69.8,6.6,49.5
+1176,Female,Computer Science,2.0,,42.8,6.9,48.7
+1177,Male,Computer Science,1.8,84.3,78.8,5.4,67.7
+1178,Female,Business Administration,3.0,85.6,80.3,4.7,85.5
+1179,Female,Mathematics,1.2,55.5,88.3,5.9,78.4
+1180,Female,Computer Science,0.7,83.7,49.0,6.1,50.2
+1181,Female,Computer Science,1.0,80.7,49.5,5.8,54.1
+1182,Male,Mathematics,7.5,,69.7,6.6,67.8
+1183,Male,Artificial Intelligence,6.6,100,52.9,6.0,84.6
+1184,Female,Computer Science,6.9,80.4,72.2,6.0,86.0
+1185,Female,Business Administration,8.6,87.0,49.2,7.0,88.7
+1186,Male,Computer Science,2.0,59.1,53.9,7.7,58.0
+1187,Female,Mathematics,4.0,,94.0,5.2,73.9
+1188,Female,Mathematics,6.7,80.4,52.4,6.3,82.2
+1189,Male,Computer Science,3.2,78.7,58.5,7.1,77.5
+1190,Male,Computer Science,7.2,74.9,82.4,5.9,89.2
+1191,Male,Business Administration,6.1,78.4,79.7,9.3,91.4
+1192,Female,Artificial Intelligence,6.2,83.1,67.4,6.5,74.8
+1193,Male,Business Administration,1.1,73.6,66.2,8.6,59.1
+1194,Male,Artificial Intelligence,8.5,62.6,72.8,8.6,90.2
+1195,Female,Business Administration,4.8,74.2,32.4,6.2,58.7
+1196,Male,Artificial Intelligence,,80.4,93.7,9.0,63.0
+1197,Male,Computer Science,7.5,85.5,65.1,6.3,78.5
+1198,Male,Artificial Intelligence,4.8,62.4,47.2,6.5,60.5
+1199,Male,Mathematics,3.2,70.7,76.6,8.2,67.2
+1200,Male,Mathematics,4.7,95.0,42.3,7.0,68.9
+1201,Male,Business Administration,1.1,62.9,69.0,9.2,58.7
+1202,Female,Computer Science,7.6,83.8,57.0,6.1,79.6
+1203,Male,Business Administration,4.8,89.8,63.7,6.0,75.0
+1204,Female,Mathematics,8.3,78.9,69.1,7.2,98.2
+1205,Male,Mathematics,7.0,88.4,63.0,6.1,87.9
+1206,Male,Artificial Intelligence,7.1,85.8,73.4,6.9,70.9
+1207,Male,Computer Science,3.6,100,61.0,9.0,83.2
+1208,Female,Computer Science,3.0,68.4,72.2,6.6,62.5
+1209,Female,Mathematics,7.6,100,56.9,5.5,75.4
+1210,Male,Computer Science,6.4,65.6,88.4,5.9,82.8
+1211,Male,Computer Science,,86.7,51.2,9.4,62.1
+1212,Male,Computer Science,8.1,100,82.6,8.4,100
+1213,Male,Artificial Intelligence,5.1,59.1,89.1,7.6,87.1
+1214,Male,Artificial Intelligence,3.5,83.4,51.0,6.1,63.7
+1215,Female,Computer Science,4.4,73.1,76.8,8.8,85.2
+1216,Female,Artificial Intelligence,0.9,74.7,64.3,8.1,59.3
+1217,Female,Artificial Intelligence,2.5,,54.9,8.5,60.4
+1218,Female,Mathematics,1.7,98.0,52.4,8.9,69.8
+1219,Male,Computer Science,3.1,67.6,79.4,9.0,68.3
+1220,Female,Business Administration,5.6,100,80.5,6.8,87.5
+1221,Male,Artificial Intelligence,2.3,70.0,51.4,5.2,64.8
+1222,Female,Computer Science,8.8,69.9,70.0,8.4,81.9
+1223,Female,Computer Science,,,67.6,6.8,77.9
+1224,Female,Artificial Intelligence,4.3,63.5,66.2,8.6,77.8
+1225,Female,Artificial Intelligence,2.8,85.9,71.9,8.0,68.6
+1226,Female,Mathematics,8.7,78.8,67.3,9.5,93.0
+1227,Female,Artificial Intelligence,8.6,94.6,66.4,9.1,100
+1228,Female,Computer Science,7.5,93.9,44.6,9.4,77.6
+1229,Male,Mathematics,3.4,100,71.1,6.4,84.9
+1230,Male,Computer Science,5.6,89.9,73.6,6.7,82.7
+1231,Male,Business Administration,6.5,82.0,74.7,5.1,71.0
+1232,Female,Computer Science,8.5,100,52.3,5.9,96.4
+1233,Female,Computer Science,4.4,79.8,40.5,6.6,60.6
+1234,Female,Computer Science,5.2,60.7,86.0,8.6,87.4
+1235,Male,Mathematics,3.1,64.0,37.8,6.0,58.2
+1236,Male,Artificial Intelligence,2.7,83.9,72.9,8.6,73.5
+1237,Female,Artificial Intelligence,7.3,100,41.6,7.9,75.6
+1238,Male,Artificial Intelligence,1.6,91.0,60.5,9.2,69.8
+1239,Female,Artificial Intelligence,4.3,64.8,67.4,7.8,66.8
+1240,Female,Artificial Intelligence,1.1,86.6,61.5,5.0,70.8
+1241,Female,Artificial Intelligence,7.4,91.4,57.6,8.0,91.4
+1242,Female,Artificial Intelligence,0.9,70.7,30.1,7.3,53.1
+1243,Female,Artificial Intelligence,4.0,89.8,62.1,6.3,78.7
+1244,Female,Computer Science,8.6,80.0,60.2,6.6,88.3
+1245,Female,Artificial Intelligence,3.5,68.5,37.3,5.9,67.4
+1246,Male,Computer Science,0.9,84.8,82.3,7.4,69.7
+1247,Female,Mathematics,,74.7,53.0,5.4,75.7
+1248,Male,Artificial Intelligence,6.8,58.7,39.8,7.2,62.0
+1249,Male,Computer Science,1.6,87.6,81.3,9.2,64.7
+1250,Female,Artificial Intelligence,2.8,52.5,59.9,8.6,68.7
+1251,Male,Computer Science,3.8,83.4,61.2,8.0,69.7
+1252,Male,Computer Science,7.4,81.2,60.4,6.3,89.4
+1253,Male,Business Administration,7.5,98.9,61.4,9.1,86.7
+1254,Female,Computer Science,0.9,86.0,71.4,7.6,67.7
+1255,Male,Computer Science,7.9,71.2,64.0,5.7,82.8
+1256,Female,Artificial Intelligence,0.8,70.5,61.0,5.7,69.8
+1257,Male,Artificial Intelligence,7.1,74.7,72.6,6.7,85.0
+1258,Female,Mathematics,,75.8,53.0,5.2,78.2
+1259,Female,Artificial Intelligence,6.5,66.9,60.3,8.6,67.4
+1260,Female,Artificial Intelligence,8.7,78.9,44.6,5.8,83.7
+1261,Male,Computer Science,6.1,82.7,57.0,5.5,78.1
+1262,Male,Artificial Intelligence,1.3,66.6,87.1,5.4,67.4
+1263,Female,Computer Science,1.9,73.1,82.5,9.5,67.7
+1264,Male,Computer Science,6.7,100,65.4,8.4,89.8
+1265,Male,Computer Science,1.5,62.6,50.0,5.5,49.3
+1266,Female,Business Administration,4.0,71.1,56.3,7.7,68.5
+1267,Female,Artificial Intelligence,1.4,45.3,82.4,4.9,61.5
+1268,Male,Artificial Intelligence,2.9,83.5,52.6,8.0,73.9
+1269,Female,Computer Science,2.8,93.8,67.1,8.2,62.3
+1270,Female,Mathematics,7.7,59.7,79.6,6.9,80.7
+1271,Female,Artificial Intelligence,0.8,95.0,43.9,8.3,58.5
+1272,Male,Mathematics,8.0,98.2,81.7,8.7,100
+1273,Male,Computer Science,3.9,77.9,64.9,5.5,77.9
+1274,Male,Artificial Intelligence,0.7,80.9,65.7,6.4,68.8
+1275,Female,Computer Science,0.7,,54.3,5.6,58.3
+1276,Female,Computer Science,4.7,78.0,83.3,4.6,70.8
+1277,Female,Artificial Intelligence,3.1,70.8,80.8,7.4,65.0
+1278,Female,Business Administration,1.3,69.4,60.9,8.0,60.5
+1279,Female,Computer Science,4.9,63.3,52.2,6.5,76.5
+1280,Male,Computer Science,5.9,64.3,84.1,7.8,76.1
+1281,Male,Computer Science,4.1,78.3,71.3,8.1,69.9
+1282,Male,Artificial Intelligence,8.9,78.1,68.7,8.6,91.9
+1283,Female,Artificial Intelligence,3.3,53.1,39.4,9.5,62.5
+1284,Female,Computer Science,3.0,81.9,65.4,7.4,74.0
+1285,Male,Computer Science,,89.5,66.8,5.3,96.4
+1286,Female,Artificial Intelligence,2.5,66.7,56.5,8.7,66.2
+1287,Male,Artificial Intelligence,6.7,70.1,51.1,5.0,75.2
+1288,Male,Artificial Intelligence,0.6,80.0,60.3,9.1,56.6
+1289,Male,Artificial Intelligence,3.5,66.8,62.6,5.2,59.6
+1290,Female,Computer Science,7.5,80.2,50.2,6.5,88.5
+1291,Female,Artificial Intelligence,8.4,86.2,77.7,5.3,100
+1292,Male,Artificial Intelligence,1.2,73.6,74.5,5.8,66.7
+1293,Female,Artificial Intelligence,7.3,98.2,55.7,8.2,87.3
+1294,Female,Mathematics,8.4,66.4,76.2,7.6,99.6
+1295,Male,Business Administration,5.4,98.7,62.8,6.8,90.6
+1296,Male,Computer Science,6.7,55.2,73.3,9.0,82.8
+1297,Male,Business Administration,6.5,51.7,90.0,8.4,72.3
+1298,Male,Artificial Intelligence,2.8,92.3,70.1,8.2,79.3
+1299,Male,Computer Science,6.7,96.2,52.7,8.1,84.4
+1300,Male,Computer Science,5.3,48.2,64.3,6.5,78.8
+1301,Female,Artificial Intelligence,0.9,72.6,78.5,7.7,63.4
+1302,Female,Artificial Intelligence,1.7,89.1,82.9,4.9,70.3
+1303,Female,Computer Science,8.2,77.6,67.3,,87.5
+1304,Male,Artificial Intelligence,1.3,67.9,52.9,6.1,54.2
+1305,Male,Mathematics,0.7,83.0,62.1,7.4,62.2
+1306,Male,Mathematics,2.6,,56.3,5.9,59.7
+1307,Female,Computer Science,1.2,93.1,75.5,,68.0
+1308,Female,Computer Science,2.8,85.6,28.7,7.6,54.7
+1309,Male,Business Administration,4.6,89.5,48.9,7.7,78.3
+1310,Male,Business Administration,1.5,63.0,64.0,9.5,49.5
+1311,Male,Artificial Intelligence,5.7,60.3,52.9,5.6,72.4
+1312,Female,Computer Science,0.7,75.0,55.0,7.5,63.0
+1313,Male,Artificial Intelligence,1.2,73.1,71.7,5.8,66.8
+1314,Male,Business Administration,8.2,82.4,62.2,7.6,93.1
+1315,Female,Mathematics,7.5,87.9,35.7,9.1,75.3
+1316,Male,Computer Science,2.8,80.9,77.1,8.0,61.0
+1317,Male,Artificial Intelligence,5.8,81.2,89.0,7.6,90.3
+1318,Male,Artificial Intelligence,7.2,100,68.9,9.4,89.7
+1319,Male,Business Administration,4.5,80.1,88.7,5.8,82.9
+1320,Male,Artificial Intelligence,8.4,74.5,44.5,5.4,77.2
+1321,Female,Computer Science,4.7,100,71.8,4.7,80.9
+1322,Male,Computer Science,6.1,63.3,57.3,7.5,72.1
+1323,Male,Business Administration,6.2,80.1,61.8,4.6,76.5
+1324,Male,Computer Science,4.1,82.3,68.7,5.2,75.5
+1325,Female,Computer Science,1.3,58.0,65.2,8.6,60.2
+1326,Male,Artificial Intelligence,6.6,68.1,51.9,6.8,68.2
+1327,Male,Business Administration,7.4,71.1,79.1,8.1,95.5
+1328,Female,Computer Science,7.2,80.6,61.7,5.5,72.9
+1329,Female,Computer Science,3.2,79.9,74.7,5.2,73.2
+1330,Female,Computer Science,1.7,100.0,62.8,5.0,72.8
+1331,Female,Computer Science,8.7,70.9,62.5,7.7,85.1
+1332,Male,Business Administration,0.9,62.4,71.7,5.2,61.6
+1333,Female,Computer Science,0.7,93.8,47.4,6.1,59.6
+1334,Male,Computer Science,4.3,81.7,80.9,6.3,82.5
+1335,Female,Artificial Intelligence,4.8,66.7,94.6,6.1,87.7
+1336,Male,Artificial Intelligence,5.9,52.4,53.3,6.0,70.5
+1337,Male,Computer Science,0.8,100,63.8,7.6,68.5
+1338,Male,Computer Science,2.1,82.2,65.5,8.3,79.8
+1339,Male,Computer Science,0.9,78.3,60.5,4.9,60.2
+1340,Male,Business Administration,6.7,83.9,64.4,5.0,72.4
+1341,Male,Computer Science,5.7,77.8,72.4,8.0,80.7
+1342,Female,Computer Science,7.5,87.6,43.9,4.5,84.6
+1343,Female,Computer Science,7.6,84.7,74.7,4.8,87.6
+1344,Male,Mathematics,6.0,50.6,64.0,8.0,76.0
+1345,Male,Mathematics,6.9,90.7,43.9,8.7,73.2
+1346,Male,Computer Science,7.8,80.4,98,9.4,90.0
+1347,Male,Artificial Intelligence,8.9,50.8,68.1,6.7,76.1
+1348,Female,Artificial Intelligence,1.9,78.2,71.1,6.2,78.1
+1349,Female,Mathematics,7.3,86.1,56.5,5.8,83.9
+1350,Female,Business Administration,0.9,71.1,39.1,8.8,46.1
+1351,Male,Artificial Intelligence,7.5,76.8,62.0,6.9,91.2
+1352,Female,Computer Science,7.1,81.3,60.3,8.3,78.1
+1353,Male,Artificial Intelligence,5.6,88.4,70.5,8.7,87.0
+1354,Male,Business Administration,3.1,71.5,68.7,7.1,74.4
+1355,Male,Mathematics,4.5,72.2,65.0,8.3,68.2
+1356,Female,Mathematics,1.9,63.1,77.3,7.1,72.7
+1357,Male,Artificial Intelligence,1.2,71.1,63.1,5.7,70.0
+1358,Male,Artificial Intelligence,3.0,68.9,74.8,6.4,74.5
+1359,Male,Business Administration,2.4,56.7,55.5,8.3,53.5
+1360,Male,Artificial Intelligence,6.9,80.2,71.6,4.9,77.2
+1361,Male,Mathematics,2.4,58.7,65.2,5.1,52.8
+1362,Female,Business Administration,2.1,,76.9,7.7,72.7
+1363,Female,Artificial Intelligence,7.7,92.0,63.8,6.1,77.0
+1364,Male,Computer Science,5.2,58.6,51.9,8.9,66.4
+1365,Male,Computer Science,2.8,61.1,81.1,5.3,68.0
+1366,Male,Mathematics,2.4,61.3,64.1,,66.4
+1367,Female,Computer Science,8.8,97.3,68.5,7.5,81.5
+1368,Female,Business Administration,1.3,81.4,87.5,6.8,74.5
+1369,Female,Artificial Intelligence,6.8,45.1,72.2,8.4,78.3
+1370,Male,Mathematics,6.2,77.9,69.6,8.1,76.9
+1371,Male,Computer Science,1.1,70.9,62.5,5.1,68.4
+1372,Male,Computer Science,3.3,81.8,61.9,7.4,70.6
+1373,Female,Computer Science,2.3,82.6,57.8,7.5,69.7
+1374,Male,Artificial Intelligence,4.2,77.4,73.7,5.6,65.7
+1375,Male,Artificial Intelligence,0.5,59.7,58.4,5.2,52.4
+1376,Male,Mathematics,8.6,69.2,52.5,5.4,73.8
+1377,Male,Business Administration,4.9,84.2,79.2,5.4,80.6
+1378,Male,Mathematics,0.7,80.8,75.9,8.7,68.8
+1379,Female,Computer Science,6.5,71.1,55.4,5.0,61.3
+1380,Female,Computer Science,1.5,63.3,55.5,8.1,54.4
+1381,Female,Business Administration,7.4,76.8,82.2,5.3,83.1
+1382,Female,Computer Science,6.9,93.0,85.6,5.7,96.7
+1383,Female,Artificial Intelligence,5.1,99.7,42.1,8.5,83.3
+1384,Male,Mathematics,6.3,75.0,68.6,6.7,66.4
+1385,Male,Artificial Intelligence,3.6,82.3,62.4,9.1,69.9
+1386,Male,Mathematics,1.5,72.1,81.7,6.9,73.2
+1387,Female,Artificial Intelligence,1.7,85.4,51.7,8.9,71.0
+1388,Female,Artificial Intelligence,8.3,91.5,53.6,8.1,86.9
+1389,Male,Mathematics,2.4,94.5,82.4,6.2,86.0
+1390,Male,Artificial Intelligence,5.4,54.2,53.5,9.0,72.1
+1391,Male,Computer Science,,72.7,65.4,6.7,67.7
+1392,Female,Business Administration,7.7,65.9,42.6,8.1,68.0
+1393,Male,Artificial Intelligence,2.9,73.8,51.0,8.6,64.3
+1394,Female,Artificial Intelligence,6.7,73.8,68.5,9.5,85.4
+1395,Male,Computer Science,2.5,79.2,54.4,6.4,57.3
+1396,Female,Computer Science,8.7,81.0,36.0,5.5,82.3
+1397,Male,Computer Science,7.1,80.9,64.9,5.2,89.0
+1398,Female,Business Administration,4.5,95.0,81.7,9.3,88.3
+1399,Male,Computer Science,,70.4,59.0,,64.9
+1400,Male,Mathematics,4.7,83.7,52.7,9.0,79.1
+1401,Female,Artificial Intelligence,3.5,58.9,78.7,5.1,71.5
+1402,Female,Artificial Intelligence,6.7,79.1,47.4,5.1,77.5
+1403,Male,Business Administration,4.3,95.0,81.8,9.0,88.4
+1404,Male,Artificial Intelligence,4.6,90.8,60.2,6.9,76.0
+1405,Male,Computer Science,1.8,69.7,53.6,6.8,52.9
+1406,Female,Mathematics,0.7,84.0,79.2,5.2,66.0
+1407,Male,Business Administration,1.3,97.5,65.1,5.0,65.7
+1408,Female,Business Administration,0.6,68.2,83.7,4.9,65.4
+1409,Female,Computer Science,4.2,65.8,80.5,9.2,78.3
+1410,Female,Mathematics,8.6,79.2,87.9,8.1,94.0
+1411,Female,Computer Science,3.9,87.4,59.3,4.8,71.9
+1412,Male,Artificial Intelligence,2.1,88.3,64.7,4.7,62.0
+1413,Male,Computer Science,4.5,90.9,39.4,8.0,71.6
+1414,Female,Business Administration,8.3,81.6,52.8,8.3,80.3
+1415,Male,Mathematics,1.6,76.2,63.1,9.2,56.6
+1416,Female,Computer Science,0.8,85.3,64.2,5.8,68.9
+1417,Male,Computer Science,2.5,68.0,74.7,,73.3
+1418,Female,Computer Science,2.3,37.7,64.7,4.8,57.5
+1419,Male,Artificial Intelligence,7.2,94.2,62.8,7.2,84.1
+1420,Female,Business Administration,0.7,91.8,40.2,8.3,48.1
+1421,Male,Business Administration,8.6,65.4,70.0,5.9,70.4
+1422,Female,Business Administration,4.9,92.5,61.3,6.3,78.1
+1423,Male,Computer Science,1.8,67.6,84.4,8.4,80.6
+1424,Female,Computer Science,4.5,96.5,98,,86.6
+1425,Female,Artificial Intelligence,8.9,69.0,68.4,5.8,89.3
+1426,Female,Artificial Intelligence,2.6,90.4,45.4,7.4,54.8
+1427,Male,Computer Science,6.9,97.1,77.1,6.9,95.0
+1428,Male,Business Administration,4.4,71.0,47.1,7.6,68.9
+1429,Female,Business Administration,,90.2,69.5,9.2,80.6
+1430,Male,Mathematics,6.3,76.1,39.4,5.0,68.7
+1431,Female,Computer Science,3.6,74.2,64.9,8.8,75.4
+1432,Male,Mathematics,5.6,77.3,50.7,5.1,81.3
+1433,Female,Computer Science,1.0,85.4,85.0,7.7,65.2
+1434,Male,Artificial Intelligence,6.5,48.9,51.2,7.5,69.8
+1435,Female,Computer Science,6.7,86.5,77.4,8.7,96.0
+1436,Female,Artificial Intelligence,8.9,72.8,45.6,6.5,69.6
+1437,Male,Computer Science,4.2,58.3,57.5,5.1,62.9
+1438,Female,Computer Science,1.0,92.8,66.2,5.1,62.1
+1439,Female,Business Administration,6.3,73.3,58.9,9.1,74.4
+1440,Male,Business Administration,2.3,85.0,64.8,7.4,73.1
+1441,Female,Mathematics,6.0,77.2,93.0,5.3,87.8
+1442,Male,Artificial Intelligence,1.1,70.4,79.9,5.0,67.6
+1443,Male,Business Administration,2.9,80.5,48.7,8.1,69.0
+1444,Female,Artificial Intelligence,7.3,99.8,38.3,8.0,70.2
+1445,Male,Mathematics,5.2,69.6,83.0,4.5,83.8
+1446,Female,Business Administration,8.1,55.0,66.8,7.4,83.4
+1447,Female,Artificial Intelligence,6.6,72.9,76.3,6.2,82.1
+1448,Male,Computer Science,7.3,90.5,45.8,8.0,80.1
+1449,Male,Computer Science,8.2,76.5,51.2,5.0,91.5
+1450,Female,Computer Science,1.2,84.6,69.5,9.4,77.6
